@@ -1,0 +1,20 @@
+Job Name | Purpose | Run Frequency | Current Owners | Documenter
+---|---|---|---|---
+OaH-build-bdd-security-tests |  Security testing for OaH | Included in OaH-dev-frontend-build-flow | OAH devs   | @sgorobet  
+OaH-build-frontend-build-master | obsolete | whenever OaH-dev-frontend-build-flow runs | @davisd | @farmanc 
+OaH-build-load-tests | | |  | @vczosek 
+OaH-build-pdf-load-tests | Looks like load test, building pdf report? @Orlando ? | | | @moka 
+OaH-build.cf.gov-API-tests | browser tests for Rate Checker API | | @Orlando | @farmanc
+OaH-build.cf.gov-browser-tests | runs all browser tests | | OAH devs | 
+OaH-build.cf.gov-browser-tests-parameterized | runs tagged Behave browser tests manually for troubleshooting purposes on build server | | OAH devs
+OaH-build.cf.gov-smoke-tests | runs Behave browser tests on build server, but only tests tagged smoke tests, and ignores production environment jobs | | OAH devs
+OaH-build.cf.gov-unit-tests | JavaScript unit tests? | | @contolini | @vczosek  
+OaH-dev-backend-build-flow | | | | @sgorobet 
+OaH-dev-backend-build-master | | | | @sgorobet 
+OaH-dev-backend-deploy-master | | | | @sgorobet 
+OaH-dev-frontend-build-flow | FLOW builds and deploys the front end jobs to build.consumerfinance.gov | polls for changes to the repo every 2 minutes | @davisd | @farmanc
+OaH-dev-frontend-build-master | builds front end, running frontendbuild.sh and setting rate checker API urls | whenever OaH-dev-frontend-build-flow runs | @davisd | @farmanc
+OaH-dev-frontend-deploy-master | copies code from the frontend-build-master /dist to build.concumserfinance.gov | OaH-dev-frontend-build-flow | @davisd | @farmanc 
+OaH-dev-load-nightly-data | Job to run the script to grab daily rates data from S3 and load them to the database on build | Run Tuesday - Saturday at 7AM | @sgorobet  | @moka 
+OaH-dev-load-nightly-data-scheduler | A scheduler to run OaH-dev-load-nightly-data, but why do we need to do this if OaH-dev-load-nightly-data is already scheduled to run on its own? @sgorobet ? | | @sgorobet | @moka  
+OaH-nightly-browser-test-setup | Sauce Tunnel setup | supposed to run nightly (does it?); re-run by [Naginator plugin](https://wiki.jenkins-ci.org/display/JENKINS/Naginator+Plugin) when Sauce connect fails | OAH devs | @farmanc
